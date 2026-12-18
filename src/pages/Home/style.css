@@ -1,0 +1,190 @@
+
+.home {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: clamp(25px, 4vw, 50px);
+    padding: clamp(40px, 6vw, 60px) 8%;
+}
+
+.home-content {
+    flex: 1 1 350px;
+    max-width: 550px;
+    min-width: 0;
+}
+
+.home-tag {
+    color: #4ade80;
+    font-size: 16px;
+}
+
+.home-content h1 {
+    color: #4ade80;
+    font-size: clamp(36px, 5vw, 55px);
+    margin: 15px 0;
+}
+
+.home-content h1 span {
+    color: #4ade80;
+}
+
+.home-content h2 {
+    color: #d1d5db;
+    font-size: clamp(19px, 2.5vw, 25px);
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #9caeaf;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.home-buttons a {
+    padding: 12px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #4ade80;
+    color: #0b0f19;
+}
+
+.btn-primary:hover {
+    background-color: #22c55e;
+}
+
+.btn-secondary {
+    border: 1px solid #4ade80;
+    color: #4ade80;
+}
+
+.btn-secondary:hover {
+    background-color: #4ade80;
+    color: #0b0f19;
+}
+
+/* CARD DE CÓDIGO */
+
+.home-code {
+    flex: 1 1 350px;
+    width: 100%;
+    max-width: 450px;
+    min-width: 0;
+
+    background-color: #111827;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.code-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 15px;
+    background-color: #1f2937;
+}
+
+.code-header span {
+    width: 11px;
+    height: 11px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #ef4444;
+}
+
+.code-header span:nth-child(2) {
+    background-color: #facc15;
+}
+
+.code-header span:nth-child(3) {
+    background-color: #4ade80;
+}
+
+.code-header p {
+    color: #9ca3af;
+    margin-left: 10px;
+    font-size: 13px;
+}
+
+.code-content {
+    padding: clamp(16px, 4vw, 25px);
+    color: #e5e7eb;
+    font-family: monospace;
+    font-size: clamp(12px, 2vw, 14px);
+    line-height: 1.8;
+    overflow-x: auto;
+}
+
+.code-content .indent {
+    padding-left: 20px;
+}
+
+/* TABLETS E TELAS MENORES */
+
+@media (max-width: 900px) {
+    .home {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .home-content {
+        max-width: 600px;
+        flex: initial;
+        width: 100%;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .home-code {
+        flex: initial;
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 500px) {
+    .home {
+        padding: 45px 6%;
+        gap: 35px;
+    }
+
+    .home-content h1 {
+        font-size: clamp(32px, 9vw, 38px);
+    }
+
+    .home-content h2 {
+        font-size: 19px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .home-buttons a {
+        width: 100%;
+    }
+}

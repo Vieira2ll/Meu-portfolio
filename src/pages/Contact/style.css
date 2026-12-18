@@ -1,0 +1,160 @@
+
+.contact {
+  width: 100%;
+  padding: 100px 8%;
+  background-color: #0b0f19;
+}
+
+/* Título */
+
+.contact-title {
+  margin-bottom: 50px;
+}
+
+.contact-title span {
+  color: #4ade80;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.contact-title h2 {
+  color: #ffffff;
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.contact-title h2 strong {
+  color: #4ade80;
+}
+
+.contact-title p {
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+/* Container */
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+/* Informações */
+
+.contact-info h3 {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.contact-info > p {
+  color: #9ca3af;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.contact-item {
+  margin-bottom: 25px;
+}
+
+.contact-item span {
+  color: #4ade80;
+  font-size: 13px;
+}
+
+.contact-item p,
+.contact-item a {
+  display: block;
+  color: #ffffff;
+  margin-top: 8px;
+  text-decoration: none;
+}
+
+/* Formulário */
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+
+  background-color: #111827;
+  border: 1px solid #374151;
+  border-radius: 6px;
+
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #4ade80;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+
+  background-color: #4ade80;
+  color: #0b0f19;
+
+  font-size: 15px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #22c55e;
+}
+/*Status do botão*/
+.form-status {
+    margin-top: 15px;
+    color: #4ade80;
+    font-size: 14px;
+}
+
+/* Responsividade */
+
+@media (max-width: 800px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 500px) {
+  .contact {
+    padding: 70px 6%;
+  }
+
+  .contact-title h2 {
+    font-size: 30px;
+  }
+}
