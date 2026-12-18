@@ -62,17 +62,17 @@ function Contact(){
 
                     <div className="contact-item">
                         <span>E-mail</span>
-                        <p>Diegohenriquevieira2@gmail.com</p>
+                        <p>Diegohenrique.devjs@gmail.com</p>
                     </div>
 
                     <div className="contact-item">
                         <span>GitHub</span>
-                        <a href="https://github.com/"  target="_blank"  rel="noreferrer"> Meu GitHub</a>
+                        <a href="https://github.com/Vieira2ll"  target="_blank"  rel="noreferrer">Meu-GitHub</a>
                     </div>
 
                     <div className="contact-item">
                         <span>LinkedIn</span>
-                        <a href="https://linkedin.com/" target="_blank" rel="noreferrer">https://www.linkedin.com/feed/</a>
+                        <a href="www.linkedin.com/in/diego-h-3a91732a7" target="_blank" rel="noreferrer">Meu-LinkedIn</a>
                     </div>
 
                 </Reveal>
