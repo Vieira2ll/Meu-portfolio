@@ -72,7 +72,7 @@ function Contact(){
 
                     <div className="contact-item">
                         <span>LinkedIn</span>
-                        <a href="www.linkedin.com/in/diego-h-3a91732a7" target="_blank" rel="noreferrer">Meu-LinkedIn</a>
+                        <a href="https://linkedin.com/in/diego-h-3a91732a7" target="_blank" rel="noreferrer">Meu-LinkedIn</a>
                     </div>
 
                 </Reveal>
